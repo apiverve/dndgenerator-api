@@ -76,7 +76,7 @@ class DndgeneratorData {
 class DndgeneratorDataResults {
   String? name;
   String? race;
-  String? class;
+  String? classValue;
   num? level;
   String? background;
   String? alignment;
@@ -86,7 +86,7 @@ class DndgeneratorDataResults {
   DndgeneratorDataResults({
     this.name,
     this.race,
-    this.class,
+    this.classValue,
     this.level,
     this.background,
     this.alignment,
@@ -97,7 +97,7 @@ class DndgeneratorDataResults {
   factory DndgeneratorDataResults.fromJson(Map<String, dynamic> json) => DndgeneratorDataResults(
       name: json['name'],
       race: json['race'],
-      class: json['class'],
+      classValue: json['class'],
       level: json['level'],
       background: json['background'],
       alignment: json['alignment'],
